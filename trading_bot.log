@@ -1,0 +1,31 @@
+2026-07-24 10:13:05 [INFO] [cli.py:79] [MOCK DEMO] Submitting order: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-07-24 10:13:05 [INFO] [cli.py:98] [MOCK DEMO] Order response -> OrderID: 1198845897, Status: FILLED, ExecutedQty: 0.001
+2026-07-24 10:13:33 [INFO] [cli.py:79] [MOCK DEMO] Submitting order: symbol=ETHUSDT, side=SELL, type=LIMIT, qty=0.05, price=3500.0
+2026-07-24 10:13:33 [INFO] [cli.py:98] [MOCK DEMO] Order response -> OrderID: 1586991280, Status: NEW, ExecutedQty: 0.0
+2026-07-24 10:13:46 [INFO] [cli.py:79] [MOCK DEMO] Submitting order: symbol=BTCUSDT, side=BUY, type=STOP_LIMIT, qty=0.01, price=68000.0
+2026-07-24 10:13:46 [INFO] [cli.py:98] [MOCK DEMO] Order response -> OrderID: 9536301279, Status: NEW, ExecutedQty: 0.0
+2026-07-24 10:15:58 [INFO] [cli.py:79] [MOCK DEMO] Submitting order: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-07-24 10:15:58 [INFO] [cli.py:98] [MOCK DEMO] Order response -> OrderID: 8934061366, Status: FILLED, ExecutedQty: 0.001
+2026-07-24 10:16:16 [INFO] [cli.py:79] [MOCK DEMO] Submitting order: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-07-24 10:16:16 [INFO] [cli.py:98] [MOCK DEMO] Order response -> OrderID: 4346749486, Status: FILLED, ExecutedQty: 0.001
+2026-07-24 10:16:39 [INFO] [cli.py:79] [MOCK DEMO] Submitting order: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-07-24 10:16:39 [INFO] [cli.py:98] [MOCK DEMO] Order response -> OrderID: 8829790250, Status: FILLED, ExecutedQty: 0.001
+2026-07-24 10:16:42 [INFO] [cli.py:79] [MOCK DEMO] Submitting order: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-07-24 10:16:42 [INFO] [cli.py:98] [MOCK DEMO] Order response -> OrderID: 5555665314, Status: FILLED, ExecutedQty: 0.001
+2026-07-24 10:27:44 [INFO] [cli.py:31] [MOCK DEMO] Executing mock order: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001
+2026-07-24 10:27:55 [INFO] [cli.py:31] [MOCK DEMO] Executing mock order: symbol=ETHUSDT, side=SELL, type=LIMIT, qty=0.05
+2026-07-24 10:28:17 [INFO] [client.py:55] Sending GET request to /fapi/v1/ping with params: {}
+2026-07-24 10:28:18 [INFO] [client.py:66] Received API response [200]: {}
+2026-07-24 10:28:29 [INFO] [cli.py:31] [MOCK DEMO] Executing mock order: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001
+2026-07-24 10:28:47 [INFO] [cli.py:31] [MOCK DEMO] Executing mock order: symbol=ETHUSDT, side=SELL, type=LIMIT, qty=0.05
+2026-07-24 10:49:06 [INFO] [client.py:55] Sending POST request to /fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1784870346109, 'signature': 'e232db0f8af74778ff610a167dd745897aa553682449e2cdb319d15cf3f30d0a'}
+2026-07-24 10:49:07 [INFO] [client.py:66] Received API response [401]: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-07-24 10:49:21 [INFO] [client.py:41] Server time synced. Offset: 100ms
+2026-07-24 10:49:21 [INFO] [client.py:71] Sending POST request to /fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 5000, 'timestamp': 1784870361863, 'signature': 'db309708b06cd53580e4fc00b8352505671b6ffcde50351a75b4dd0133b7af5e'}
+2026-07-24 10:49:22 [INFO] [client.py:82] Received API response [401]: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-07-24 10:52:07 [INFO] [cli.py:31] [MOCK DEMO] Executing mock order: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001
+2026-07-24 10:52:29 [INFO] [client.py:41] Server time synced. Offset: 8ms
+2026-07-24 10:52:29 [INFO] [client.py:71] Sending POST request to /fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 5000, 'timestamp': 1784870549370, 'signature': '23f20ba0b85787a1f09adeda0d233a0d704e8d7357b1f107afe46986088bb75c'}
+2026-07-24 10:52:30 [INFO] [client.py:82] Received API response [401]: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-07-24 10:58:14,208 - INFO - [MOCK DEMO] Simulated order: BUY 0.001 BTCUSDT @ MARKET
+2026-07-24 10:58:24,837 - INFO - [MOCK DEMO] Simulated order: SELL 0.05 ETHUSDT @ LIMIT
